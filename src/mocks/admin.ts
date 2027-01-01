@@ -1,0 +1,4 @@
+import type {AuditLog} from "@/types/platform";
+export const adminSources=[{name:"Pantauan pasar ilustratif",type:"Observasi pasar",region:"Beberapa wilayah",updated:"23 Des 2026",status:"Demo"},{name:"Laporan komunitas contoh",type:"Laporan komunitas",region:"Indonesia",updated:"22 Des 2026",status:"Demo"}];
+export const demoUsers=[{name:"Siti Rahmawati",role:"Petani",joined:"12 Des 2026",status:"Aktif"},{name:"Pengelola Demo",role:"Administrator demo",joined:"01 Des 2026",status:"Demo"}];
+export const auditLogs:AuditLog[]=[{id:"AU-001",activity:"Data contoh dimuat",actor:"Sistem demo",module:"Data harga",timestamp:"23 Des 2026, 09.10",description:"Mock observasi ditampilkan untuk demonstrasi."},{id:"AU-002",activity:"Laporan contoh diterima",actor:"Sistem demo",module:"Laporan masyarakat",timestamp:"23 Des 2026, 08.30",description:"Laporan menunggu peninjauan dalam lingkungan demo."}];

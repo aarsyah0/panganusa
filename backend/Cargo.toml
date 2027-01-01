@@ -1,0 +1,40 @@
+[package]
+name = "panganusa-backend"
+default-run = "panganusa-backend"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+
+[lib]
+name = "panganusa_backend"
+path = "src/lib.rs"
+
+[[bin]]
+name = "panganusa-backend"
+path = "src/main.rs"
+
+[dependencies]
+argon2 = "0.5.3"
+chrono = { version = "0.4", features = ["serde"] }
+sha2 = "0.10.8"
+axum = { version = "0.8.4", features = ["json", "macros"] }
+dotenvy = "0.15.7"
+http = "1.2"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+rust_decimal = "=1.43.0"
+sqlx = { version = "0.8.6", default-features = false, features = ["runtime-tokio-rustls", "mysql", "chrono", "rust_decimal", "json", "migrate", "macros"] }
+thiserror = "2.0"
+tokio = { version = "1.43", features = ["macros", "rt-multi-thread", "signal", "time", "sync"] }
+tower = { version = "0.5", features = ["util"] }
+tower-http = { version = "0.6", features = ["cors", "timeout", "trace"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt", "json"] }
+uuid = { version = "=1.13.1", features = ["v4"] }
+# Keep transitive URL/UUID dependencies compatible with installed Rust 1.85.
+idna = "=1.0.3"
+idna_adapter = "=1.2.0"
+url = "=2.5.4"
+
+[dev-dependencies]
+http-body-util = "0.1"

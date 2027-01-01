@@ -1,0 +1,11 @@
+erDiagram
+ COMMODITY_CATEGORIES ||--o{ COMMODITIES : groups
+ UNITS ||--o{ COMMODITIES : base_unit
+ REGIONS ||--o{ REGIONS : parent
+ REGIONS ||--o{ MARKETS : locates
+ MARKET_TYPES ||--o{ MARKETS : classifies
+ COMMODITIES ||--o{ PRICE_OBSERVATIONS : observed
+ REGIONS ||--o{ PRICE_OBSERVATIONS : located
+ MARKETS o|--o{ PRICE_OBSERVATIONS : optional_market
+ DATA_SOURCES ||--o{ PRICE_OBSERVATIONS : provenance
+ MARKET_LEVELS ||--o{ PRICE_OBSERVATIONS : level

@@ -1,0 +1,6 @@
+erDiagram
+ USERS ||--o{ USER_ROLES : assigned
+ ROLES ||--o{ USER_ROLES : has
+ ROLES ||--o{ ROLE_PERMISSIONS : grants
+ PERMISSIONS ||--o{ ROLE_PERMISSIONS : assigned
+ USERS ||--o| FARMERS : profile

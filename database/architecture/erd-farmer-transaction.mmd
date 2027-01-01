@@ -1,0 +1,13 @@
+erDiagram
+ USERS ||--o| FARMERS : owns
+ REGIONS ||--o{ FARMERS : located
+ FARMERS ||--o{ FARMER_COMMODITIES : grows
+ COMMODITIES ||--o{ FARMER_COMMODITIES : crop
+ FARMERS ||--o{ HARVESTS : records
+ COMMODITIES ||--o{ HARVESTS : harvest
+ REGIONS ||--o{ HARVESTS : located
+ HARVESTS o|--o{ SALES_TRANSACTIONS : optional_link
+ FARMERS ||--o{ SALES_TRANSACTIONS : seller
+ COMMODITIES ||--o{ SALES_TRANSACTIONS : sold
+ FILE_ATTACHMENTS ||--o{ SALES_EVIDENCE : evidence
+ SALES_TRANSACTIONS ||--o{ SALES_EVIDENCE : has
